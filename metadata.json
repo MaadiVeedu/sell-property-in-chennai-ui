@@ -1,0 +1,6 @@
+{
+  "name": "MaadiVeedu — Sell Your Property in Chennai",
+  "description": "List your flat, independent house, residential plot, or farmland in Chennai and reach verified local buyers directly on MaadiVeedu.com.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
