@@ -417,50 +417,57 @@ export interface OwnerTestimonial {
   name: string;
   subtitle: string;
   quote: string;
+  avatarBgClass: string;
 }
 
 export const OWNER_TESTIMONIALS: OwnerTestimonial[] = [
   {
-    initials: 'SK',
-    name: 'Senthil Kumar',
-    subtitle: '2BHK Flat • Velachery',
-    quote:
-      'Adding our apartment details and floor plan took around ten minutes. Within the first week, we got calls from three families specifically looking near Velachery station, which saved us a lot of unnecessary site visits.',
-  },
-  {
-    initials: 'KM',
-    name: 'Karthikeyan M',
-    subtitle: 'Independent House • Anna Nagar',
-    quote:
-      'Updating the asking price and swapping a few daytime photos was straightforward. Having control over the listing details made it much easier to manage enquiries alongside my office schedule.',
-  },
-  {
-    initials: 'LP',
-    name: 'Lakshmi Priya',
-    subtitle: '3BHK Apartment • Porur',
-    quote:
-      'Listing both English and Tamil property details helped local families understand the floor layout and parking space quickly before scheduling a weekend visit.',
-  },
-  {
-    initials: 'AR',
-    name: 'Aravind Rajagopal',
-    subtitle: 'Gated Villa • OMR',
-    quote:
-      'Having the stamp duty and area conversion tools on the same site made it easier to cross-check our sq.ft calculations and set a realistic asking price from day one.',
-  },
-  {
     initials: 'SN',
-    name: 'Subramanian N',
-    subtitle: 'Residential Land • Pallavaram',
+    name: 'Subramanian N.',
+    subtitle: 'Flat Owner, Velachery',
+    avatarBgClass: 'bg-[#F97316]',
     quote:
-      'The document checklist reminded us to keep our latest EC and Patta copies ready early, so discussions with serious buyers moved smoothly without last-minute delays.',
+      'Sold my 2BHK flat in Velachery in just 3 weeks! Got direct enquiries from genuine, verified buyers without paying any brokerage. The platform is super intuitive, and SMS alerts helped me respond instantly.',
   },
   {
     initials: 'RS',
     name: 'Revathi Sundaram',
-    subtitle: 'Residential Plot • Tambaram',
+    subtitle: 'Plot Owner, Tambaram',
+    avatarBgClass: 'bg-[#DC2626]',
     quote:
-      'I liked that we could clearly mention the CMDA approval and road width right in the listing. Serious buyers checked the details beforehand and came prepared with relevant questions.',
+      'Listed my residential plot in Tambaram on MaadiVeedu. Received over 15 calls from direct buyers within 10 days. Dealing directly made the whole process smooth and transparent. Highly recommended for Chennai property owners!',
+  },
+  {
+    initials: 'KM',
+    name: 'Karthikeyan M.',
+    subtitle: 'House Owner, Anna Nagar',
+    avatarBgClass: 'bg-[#EA580C]',
+    quote:
+      'Sold our independent house in Anna Nagar directly to a local family. Updating daytime photos and price details took minutes, and having full control over site visits saved us so much time.',
+  },
+  {
+    initials: 'AR',
+    name: 'Aravind Rajagopal',
+    subtitle: 'Villa Seller, OMR',
+    avatarBgClass: 'bg-[#F97316]',
+    quote:
+      'Listed our gated villa along OMR and connected with serious IT corridor buyers within the first week. The stamp duty estimator and clear listing details helped buyers come well prepared.',
+  },
+  {
+    initials: 'LP',
+    name: 'Lakshmi Priya',
+    subtitle: 'Apartment Owner, Porur',
+    avatarBgClass: 'bg-[#DC2626]',
+    quote:
+      'Sharing property details in both English and Tamil for our 3BHK flat in Porur helped families check the floor layout and car parking before visiting. We finalized a fair price with zero brokerage.',
+  },
+  {
+    initials: 'SK',
+    name: 'Senthil Kumar',
+    subtitle: 'Plot Seller, Pallavaram',
+    avatarBgClass: 'bg-[#EA580C]',
+    quote:
+      'Posted our CMDA-approved plot in Pallavaram with road width and Patta details clearly mentioned. Every enquiry we received was genuine and relevant, making closing much faster than expected.',
   },
 ];
 

@@ -55,13 +55,7 @@
 
 @media (min-width: 768px) {
   .testimonial-carousel-viewport {
-    --carousel-slide-size: 56%;
-  }
-}
-
-@media (min-width: 1024px) {
-  .testimonial-carousel-viewport {
-    --carousel-slide-size: 42%;
+    --carousel-slide-size: 50%;
   }
 }
 
@@ -70,11 +64,11 @@
   width: 100%;
   will-change: transform;
   transform: translate3d(
-    calc(50% - (var(--active-slide, 6) + 0.5) * var(--carousel-slide-size)),
+    calc(var(--active-slide, 6) * -1 * var(--carousel-slide-size)),
     0,
     0
   );
-  transition: transform 450ms ease-in-out;
+  transition: transform 500ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .testimonial-carousel-track[data-instant="true"],
@@ -84,15 +78,6 @@
 
 .testimonial-carousel-slide {
   flex: 0 0 var(--carousel-slide-size);
-}
-
-.testimonial-carousel-card {
-  transition:
-    transform 450ms ease-in-out,
-    opacity 450ms ease-in-out,
-    background-color 300ms ease,
-    border-color 300ms ease,
-    box-shadow 300ms ease;
 }
 
 .testimonial-carousel-track[data-slide="0"] { --active-slide: 0; }
@@ -113,6 +98,35 @@
 .testimonial-carousel-track[data-slide="15"] { --active-slide: 15; }
 .testimonial-carousel-track[data-slide="16"] { --active-slide: 16; }
 .testimonial-carousel-track[data-slide="17"] { --active-slide: 17; }
+
+.reviews-section-bg {
+  background: linear-gradient(135deg, #F2FBF1 0%, #FFFFFF 55%, #EEF9ED 100%);
+}
+
+.reviews-flame-text {
+  background: linear-gradient(90deg, #ff6a00 0%, #d42400 55%, #9e0000 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.reviews-flame-avatar {
+  background: linear-gradient(135deg, #ff6a00 0%, #d42400 55%, #9e0000 100%);
+}
+
+.review-progress-indicator {
+  width: calc(100% / 6);
+  background: linear-gradient(90deg, #ff6a00 0%, #d42400 55%, #9e0000 100%);
+  transform: translate3d(calc(var(--progress-index, 0) * 100%), 0, 0);
+  transition: transform 500ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.review-progress-indicator[data-progress="0"] { --progress-index: 0; }
+.review-progress-indicator[data-progress="1"] { --progress-index: 1; }
+.review-progress-indicator[data-progress="2"] { --progress-index: 2; }
+.review-progress-indicator[data-progress="3"] { --progress-index: 3; }
+.review-progress-indicator[data-progress="4"] { --progress-index: 4; }
+.review-progress-indicator[data-progress="5"] { --progress-index: 5; }
 
 /* Documents Showcase 1-by-1 Horizontal Sliding Track */
 .doc-carousel-track {
