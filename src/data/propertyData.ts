@@ -422,52 +422,150 @@ export interface OwnerTestimonial {
 
 export const OWNER_TESTIMONIALS: OwnerTestimonial[] = [
   {
-    initials: 'SN',
-    name: 'Subramanian N.',
-    subtitle: 'Flat Owner, Velachery',
+    initials: 'RR',
+    name: 'Rupa Rupa',
+    subtitle: 'Verified Google Reviewer',
     avatarBgClass: 'bg-[#F97316]',
     quote:
-      'Sold my 2BHK flat in Velachery in just 3 weeks! Got direct enquiries from genuine, verified buyers without paying any brokerage. The platform is super intuitive, and SMS alerts helped me respond instantly.',
+      'Excellent portal and AI-integrated, making it very useful and simple for posting property listings directly.',
   },
   {
-    initials: 'RS',
-    name: 'Revathi Sundaram',
-    subtitle: 'Plot Owner, Tambaram',
+    initials: 'KS',
+    name: 'Kavi Sathish',
+    subtitle: 'Verified Google Reviewer',
     avatarBgClass: 'bg-[#DC2626]',
     quote:
-      'Listed my residential plot in Tambaram on MaadiVeedu. Received over 15 calls from direct buyers within 10 days. Dealing directly made the whole process smooth and transparent. Highly recommended for Chennai property owners!',
+      'I searched for a property in Chennai through MaadiVeedu.com and found a wonderful place. Contacting the property owner directly was smooth and hassle-free.',
   },
   {
-    initials: 'KM',
-    name: 'Karthikeyan M.',
-    subtitle: 'House Owner, Anna Nagar',
+    initials: 'J',
+    name: 'Jassim',
+    subtitle: 'Verified Google Reviewer',
     avatarBgClass: 'bg-[#EA580C]',
     quote:
-      'Sold our independent house in Anna Nagar directly to a local family. Updating daytime photos and price details took minutes, and having full control over site visits saved us so much time.',
+      'I used the portal to search for a property for my brother, and it was a far superior experience compared to other property platforms.',
   },
   {
-    initials: 'AR',
-    name: 'Aravind Rajagopal',
-    subtitle: 'Villa Seller, OMR',
+    initials: 'A',
+    name: 'Arthiselvi',
+    subtitle: 'Verified Google Reviewer',
     avatarBgClass: 'bg-[#F97316]',
     quote:
-      'Listed our gated villa along OMR and connected with serious IT corridor buyers within the first week. The stamp duty estimator and clear listing details helped buyers come well prepared.',
+      'A wonderful experience on MaadiVeedu.com—packed with helpful AI features, user-friendly, and much easier to navigate.',
   },
   {
-    initials: 'LP',
-    name: 'Lakshmi Priya',
-    subtitle: 'Apartment Owner, Porur',
+    initials: 'KK',
+    name: 'Kavi Kavi',
+    subtitle: 'Verified Google Reviewer',
     avatarBgClass: 'bg-[#DC2626]',
     quote:
-      'Sharing property details in both English and Tamil for our 3BHK flat in Porur helped families check the floor layout and car parking before visiting. We finalized a fair price with zero brokerage.',
+      'MaadiVeedu.com is an excellent real estate platform with great potential. It makes property searching and listing easier and more transparent.',
   },
   {
-    initials: 'SK',
-    name: 'Senthil Kumar',
-    subtitle: 'Plot Seller, Pallavaram',
+    initials: 'MS',
+    name: 'Muruga Saravana',
+    subtitle: 'Verified Google Reviewer',
     avatarBgClass: 'bg-[#EA580C]',
     quote:
-      'Posted our CMDA-approved plot in Pallavaram with road width and Patta details clearly mentioned. Every enquiry we received was genuine and relevant, making closing much faster than expected.',
+      'Very good and advanced search engine to explore properties across locations. Easy to use and a great platform for all types of real estate.',
+  },
+  {
+    initials: 'SJ',
+    name: 'Sherwin Jesus',
+    subtitle: 'Local Guide · Google Reviewer',
+    avatarBgClass: 'bg-[#F97316]',
+    quote:
+      'Had a good experience with MaadiVeedu.com. It is a very useful platform for finding properties that match our budget and requirements.',
+  },
+  {
+    initials: 'VK',
+    name: 'Vignesh Kumar',
+    subtitle: 'Verified Google Reviewer',
+    avatarBgClass: 'bg-[#DC2626]',
+    quote:
+      'Really good experience! The website is easy to use, finding properties is simple, and the listings have clear, useful details.',
+  },
+  {
+    initials: 'SA',
+    name: 'Shahul Appavu',
+    subtitle: 'Local Guide · Google Reviewer',
+    avatarBgClass: 'bg-[#EA580C]',
+    quote:
+      'I’m really happy with my experience with Maadiveedu.com. As a property seller, choosing the Pro Seller Package turned out to be a great decision.',
+  },
+  {
+    initials: 'SS',
+    name: 'Sagul Sir',
+    subtitle: 'Verified Google Reviewer',
+    avatarBgClass: 'bg-[#F97316]',
+    quote: 'A wonderful property search experience with AI – even from abroad.',
+  },
+];
+
+export const BUY_OWNER_TESTIMONIALS: OwnerTestimonial[] = [
+  {
+    initials: 'KS',
+    name: 'Kavi Sathish',
+    subtitle: 'Verified Google Reviewer',
+    avatarBgClass: 'bg-[#F97316]',
+    quote:
+      'I searched for a property in Chennai through MaadiVeedu.com and found a wonderful place. Contacting the property owner directly was smooth and hassle-free.',
+  },
+  {
+    initials: 'J',
+    name: 'Jassim',
+    subtitle: 'Verified Google Reviewer',
+    avatarBgClass: 'bg-[#DC2626]',
+    quote:
+      'I used the portal to search for a property for my brother, and it was a far superior experience compared to other property platforms.',
+  },
+  {
+    initials: 'SJ',
+    name: 'Sherwin Jesus',
+    subtitle: 'Local Guide · Google Reviewer',
+    avatarBgClass: 'bg-[#EA580C]',
+    quote:
+      'Had a good experience with MaadiVeedu.com. It is a very useful platform for finding properties that match our budget and requirements.',
+  },
+  {
+    initials: 'VK',
+    name: 'Vignesh Kumar',
+    subtitle: 'Verified Google Reviewer',
+    avatarBgClass: 'bg-[#F97316]',
+    quote:
+      'Really good experience! The website is easy to use, finding properties is simple, and the listings have clear, useful details.',
+  },
+  {
+    initials: 'MS',
+    name: 'Muruga Saravana',
+    subtitle: 'Verified Google Reviewer',
+    avatarBgClass: 'bg-[#DC2626]',
+    quote:
+      'Very good and advanced search engine to explore properties across locations. Easy to use and a great platform for all types of real estate.',
+  },
+  {
+    initials: 'A',
+    name: 'Arthiselvi',
+    subtitle: 'Verified Google Reviewer',
+    avatarBgClass: 'bg-[#EA580C]',
+    quote:
+      'A wonderful experience on MaadiVeedu.com—packed with helpful AI features, user-friendly, and much easier to navigate.',
+  },
+  {
+    initials: 'KK',
+    name: 'Kavi Kavi',
+    subtitle: 'Verified Google Reviewer',
+    avatarBgClass: 'bg-[#F97316]',
+    quote:
+      'MaadiVeedu.com is an excellent real estate platform with great potential. It makes property searching and listing easier and more transparent.',
+  },
+  {
+    initials: 'RR',
+    name: 'Rupa Rupa',
+    subtitle: 'Verified Google Reviewer',
+    avatarBgClass: 'bg-[#DC2626]',
+    quote:
+      'Excellent portal and AI-integrated, making it very useful and simple for posting property listings directly.',
   },
 ];
 

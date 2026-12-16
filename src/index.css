@@ -64,7 +64,7 @@
   width: 100%;
   will-change: transform;
   transform: translate3d(
-    calc(var(--active-slide, 6) * -1 * var(--carousel-slide-size)),
+    calc(var(--active-slide, 10) * -1 * var(--carousel-slide-size)),
     0,
     0
   );
@@ -98,6 +98,18 @@
 .testimonial-carousel-track[data-slide="15"] { --active-slide: 15; }
 .testimonial-carousel-track[data-slide="16"] { --active-slide: 16; }
 .testimonial-carousel-track[data-slide="17"] { --active-slide: 17; }
+.testimonial-carousel-track[data-slide="18"] { --active-slide: 18; }
+.testimonial-carousel-track[data-slide="19"] { --active-slide: 19; }
+.testimonial-carousel-track[data-slide="20"] { --active-slide: 20; }
+.testimonial-carousel-track[data-slide="21"] { --active-slide: 21; }
+.testimonial-carousel-track[data-slide="22"] { --active-slide: 22; }
+.testimonial-carousel-track[data-slide="23"] { --active-slide: 23; }
+.testimonial-carousel-track[data-slide="24"] { --active-slide: 24; }
+.testimonial-carousel-track[data-slide="25"] { --active-slide: 25; }
+.testimonial-carousel-track[data-slide="26"] { --active-slide: 26; }
+.testimonial-carousel-track[data-slide="27"] { --active-slide: 27; }
+.testimonial-carousel-track[data-slide="28"] { --active-slide: 28; }
+.testimonial-carousel-track[data-slide="29"] { --active-slide: 29; }
 
 .reviews-section-bg {
   background: linear-gradient(135deg, #F2FBF1 0%, #FFFFFF 55%, #EEF9ED 100%);
@@ -115,7 +127,7 @@
 }
 
 .review-progress-indicator {
-  width: calc(100% / 6);
+  width: calc(100% / 10);
   background: linear-gradient(90deg, #ff6a00 0%, #d42400 55%, #9e0000 100%);
   transform: translate3d(calc(var(--progress-index, 0) * 100%), 0, 0);
   transition: transform 500ms cubic-bezier(0.22, 1, 0.36, 1);
@@ -127,6 +139,10 @@
 .review-progress-indicator[data-progress="3"] { --progress-index: 3; }
 .review-progress-indicator[data-progress="4"] { --progress-index: 4; }
 .review-progress-indicator[data-progress="5"] { --progress-index: 5; }
+.review-progress-indicator[data-progress="6"] { --progress-index: 6; }
+.review-progress-indicator[data-progress="7"] { --progress-index: 7; }
+.review-progress-indicator[data-progress="8"] { --progress-index: 8; }
+.review-progress-indicator[data-progress="9"] { --progress-index: 9; }
 
 /* Documents Showcase 1-by-1 Horizontal Sliding Track */
 .doc-carousel-track {

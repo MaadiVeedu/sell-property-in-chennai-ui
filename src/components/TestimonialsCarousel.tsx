@@ -4,9 +4,15 @@ import type { OwnerTestimonial } from '../data/propertyData';
 
 interface TestimonialsCarouselProps {
   items: OwnerTestimonial[];
+  headingLine1?: string;
+  headingLine2Prefix?: string;
+  headingHighlight?: string;
+  subDescription?: string;
+  ariaLabel?: string;
 }
 
 const AUTO_ADVANCE_MS = 2000;
+const GOOGLE_REVIEWS_URL = 'https://share.google/GfqK197dBZq5S0D5E';
 
 function GoogleGIcon() {
   return (
@@ -71,7 +77,14 @@ function BrandQuoteIcon() {
   );
 }
 
-export function TestimonialsCarousel({ items }: TestimonialsCarouselProps) {
+export function TestimonialsCarousel({
+  items,
+  headingLine1 = 'What Our Property',
+  headingLine2Prefix = 'Owners & Buyers',
+  headingHighlight = 'Say',
+  subDescription = 'Real Google reviews from users who searched, listed, and connected directly with property owners and buyers on MaadiVeedu.com.',
+  ariaLabel = 'What Our Property Owners & Buyers Say',
+}: TestimonialsCarouselProps) {
   const count = items.length;
   const slides = useMemo(
     () => [
@@ -240,7 +253,7 @@ export function TestimonialsCarousel({ items }: TestimonialsCarouselProps) {
     <section
       className="reviews-section-bg py-14 sm:py-16 lg:py-20 border-y border-[#2B9B1F]/15"
       aria-roledescription="carousel"
-      aria-label="What Chennai Property Owners Say"
+      aria-label={ariaLabel}
     >
       <div
         className="w-full max-w-[1140px] mx-auto px-6 outline-none"
@@ -258,44 +271,46 @@ export function TestimonialsCarousel({ items }: TestimonialsCarouselProps) {
           <div className="flex flex-col items-start">
             {/* Top Tinted Pill Badge */}
             <span className="inline-flex items-center rounded-full bg-[#E9F7E8] border border-[#2B9B1F]/30 px-3.5 py-1.5 text-[11px] font-bold uppercase tracking-[0.06em] text-[#2B9B1F] whitespace-nowrap">
-              4.9&#9733; ON GOOGLE &middot; 184 REVIEWS
+              5.0&#9733; ON GOOGLE &middot; 13 REVIEWS
             </span>
 
             {/* Two-Line Bold Heading */}
-            <h2 className="mt-5 text-[28px] sm:text-[32px] lg:text-[31px] font-extrabold tracking-tight leading-[1.16] text-[#111827]">
-              What Chennai Property
+            <h2 className="mt-5 h-[75.9px] text-[28px] sm:text-[32px] lg:text-[31px] font-extrabold tracking-tight leading-[40.96px] text-[#111827]">
+              {headingLine1}
               <br />
-              Owners <span className="reviews-flame-text bg-clip-text text-transparent">Say</span>
+              {headingLine2Prefix}{' '}
+              <span className="reviews-flame-text bg-clip-text text-transparent">
+                {headingHighlight}
+              </span>
             </h2>
 
             {/* Sub-description */}
             <p className="mt-4 text-[15px] text-[#4B5563] leading-[1.6] max-w-[360px]">
-              Real feedback from homeowners, landlords, and plot sellers who listed and sold
-              directly on MaadiVeedu.com.
+              {subDescription}
             </p>
 
             {/* White Rating Summary Card */}
             <div className="mt-7 w-full max-w-[350px] bg-white rounded-[16px] border border-[#2B9B1F]/25 shadow-[0_10px_25px_-5px_rgba(43,155,31,0.08)] px-6 py-5">
               <div className="flex items-center gap-4">
                 <span className="text-[44px] font-extrabold leading-none tracking-tight text-[#111827] tabular-nums">
-                  4.9
+                  5.0
                 </span>
                 <div className="min-w-0">
-                  <div className="flex items-center gap-0.5" aria-label="4.9 out of 5 stars">
+                  <div className="flex items-center gap-0.5" aria-label="5.0 out of 5 stars">
                     <SolidStarIcon />
                     <SolidStarIcon />
                     <SolidStarIcon />
                     <SolidStarIcon />
                     <SolidStarIcon />
                   </div>
-                  <p className="mt-1.5 text-[12.5px] text-[#6B7280] leading-snug">
-                    Based on 184 Google reviews
+                  <p className="mt-1.5 border-[#525661] text-[12.5px] text-[#6B7280] leading-snug">
+                    Based on 13 Google reviews
                   </p>
                 </div>
               </div>
 
               <a
-                href="https://www.google.com/search?q=MaadiVeedu.com+Chennai+reviews"
+                href={GOOGLE_REVIEWS_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="mt-4 inline-flex items-center gap-1.5 text-[13.5px] font-semibold text-[#2B9B1F] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2B9B1F]"
@@ -330,7 +345,7 @@ export function TestimonialsCarousel({ items }: TestimonialsCarouselProps) {
               </button>
 
               <span className="ml-1 text-[13.5px] font-medium text-[#6B7280] tabular-nums">
-                184 reviews
+                13 Google reviews
               </span>
             </div>
           </div>
@@ -398,10 +413,16 @@ export function TestimonialsCarousel({ items }: TestimonialsCarouselProps) {
                             </div>
                           </div>
 
-                          <span className="inline-flex items-center gap-1.5 rounded-full bg-[#F3F4F6] px-2.5 py-1 text-[11px] font-semibold text-[#374151] whitespace-nowrap shrink-0">
+                          <a
+                            href={GOOGLE_REVIEWS_URL}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            onPointerDown={(e) => e.stopPropagation()}
+                            className="inline-flex items-center gap-1.5 rounded-full bg-[#F3F4F6] hover:bg-[#E5E7EB] px-2.5 py-1 text-[11px] font-semibold text-[#374151] whitespace-nowrap shrink-0 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2B9B1F]"
+                          >
                             <GoogleGIcon />
                             <span>Review</span>
-                          </span>
+                          </a>
                         </div>
                       </article>
                     </div>

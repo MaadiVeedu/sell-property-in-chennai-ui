@@ -419,7 +419,11 @@ export default function App() {
                         className={
                           isAerialLand
                             ? 'w-full h-full object-cover object-bottom block select-none transition-transform duration-300 ease-out group-hover:scale-[1.03] motion-reduce:transform-none'
-                            : 'max-h-[175px] w-auto max-w-full object-contain object-bottom block select-none transition-transform duration-300 ease-out group-hover:scale-[1.03] motion-reduce:transform-none'
+                            : locality.id === 'velachery'
+                              ? 'max-h-[175px] w-[350.65px] object-contain object-bottom block select-none transition-transform duration-300 ease-out group-hover:scale-[1.03] motion-reduce:transform-none'
+                              : locality.id === 'pallavaram'
+                                ? 'w-[350.525px] h-[181.988px] object-contain object-bottom block select-none transition-transform duration-300 ease-out group-hover:scale-[1.03] motion-reduce:transform-none'
+                                : 'max-h-[175px] w-auto max-w-full object-contain object-bottom block select-none transition-transform duration-300 ease-out group-hover:scale-[1.03] motion-reduce:transform-none'
                         }
                       />
                     </div>
